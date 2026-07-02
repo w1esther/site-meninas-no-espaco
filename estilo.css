@@ -1,0 +1,93 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #e8f5e9, #c8e6c9);
+    color: #1b4332;
+    line-height: 1.8;
+    padding: 30px;
+}
+
+/* Container central */
+body {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Título principal */
+h1 {
+    background: linear-gradient(135deg, #2d6a4f, #40916c);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: 2rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    margin-bottom: 40px;
+}
+
+/* Parágrafos */
+p {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 22px;
+    border-left: 6px solid #2d6a4f;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+    text-align: justify;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Imagens */
+img {
+    display: block;
+    margin: 25px auto 50px auto;
+    width: 90%;
+    max-width: 850px;
+    border-radius: 18px;
+    border: 5px solid #2d6a4f;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar mouse */
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Barra decorativa no topo */
+body::before {
+    content: "";
+    display: block;
+    height: 12px;
+    width: 100%;
+    background: linear-gradient(to right, #1b4332, #52b788, #1b4332);
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+        padding: 20px;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    img {
+        width: 100%;
+    }
+}
